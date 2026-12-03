@@ -24,5 +24,6 @@
 1. Right-click the **Start Menu** and select **Terminal (Admin)** or **PowerShell (Admin)**.
 2. Paste the command below and press **Enter**:
 
-```powershell
-irm [https://mrflex2013.github.io/Winrar_Activator/WAS.ps1](https://mrflex2013.github.io/Winrar_Activator/WAS.ps1) | iex
+    ```powershell
+    irm https://mrflex2013.github.io/Winrar_Activator/WAS.ps1 | iex
+    ```
